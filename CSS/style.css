@@ -1,0 +1,116 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ height: 100vh;
+background-image: url(../image/pieces-lilac-flowers-white-wooden-top.jpg);
+  background-position: center;
+  background-size: cover;
+
+;
+}
+.container {
+ 
+  text-align: center;
+
+
+  width: 500px;
+
+color: white;
+border: 1px solid rgba(0, 0, 0, 0.1);
+  
+  background-color: rgba(232, 200, 215, 0.97);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+ 
+}
+
+#quote {
+  flex-direction: column;
+  display: flex;
+ font-style: italic;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.7s ease-in-out;
+ color: white;
+}
+#quote.content {
+  opacity: 1;
+}
+.quote-content {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+.quote-content p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+ 
+}
+
+h1 {
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+}
+
+
+button:hover{
+
+border: 1px solid #7a8e74  !important;
+color:white !important;
+background-color: #7a8e74 !important;
+opacity: 0.65 !important;
+border-radius: 8px !important;
+padding: 10px 20px !important;
+}
+
+
+
+button{
+
+border: 1px solid white  !important;
+color:black !important;
+background-color: white !important;
+
+border-radius: 8px !important;
+padding: 10px 20px !important;
+}
+
+
+#quote p {
+  margin: 5px;
+  font-size: 20px;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(15px);
+  transition: all 0.5s ease-in-out;
+}
+
+#quote.content p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.author {
+  margin-top: 8px;
+  font-size:20px;
+  font-style: italic;
+  color: white;
+}
+h1 i {
+ 
+  font-size: 35px;
+color: white;
+  display: block;
+}
